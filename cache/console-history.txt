@@ -1,0 +1,39 @@
+cd ~/bondlink/frontend
+npx hardhat node
+npx hardhat run scripts/interact.js --network localhost
+}  console.log("No event logs found.");} else {  console.log("Updated By:", event.args.updatedBy);  console.log("New Value:", event.args.newValue.toString());  console.log("Old Value:", event.args.oldValue.toString());  console.log("📢 Event:", event.name);  const event = iface.parseLog(receipt.logs[0]);if (receipt.logs.length > 0) {
+const iface = BondContract.interface;
+const BondContract = await ethers.getContractFactory("BondContract");
+const receipt = await ethers.provider.getTransactionReceipt("0x63c39b93a19aceb351fc579e08218c410f399dac1b89e2884b7d3daab3efdfb1");
+}  console.log("No event logs found.");} else {  console.log("Updated By:", event.args.updatedBy);  console.log("New Value:", event.args.newValue.toString());  console.log("Old Value:", event.args.oldValue.toString());  console.log("📢 Event:", event.name);  const event = iface.parseLog(receipt.logs[0]);if (receipt.logs.length > 0) {
+const iface = BondContract.interface;
+const BondContract = await ethers.getContractFactory("BondContract");
+const receipt = await ethers.provider.getTransactionReceipt("0x63c39b93a19aceb351fc579e08218c410f399dac1b89e2884b7d3daab3efdfb1");
+.exit
+    ^^^^^^^
+receipt.logs
+const receipt = await ethers.provider.getTransactionReceipt("0xYOUR_NEW_TX_HASH");
+.exit
+console.log(block);
+const block = await ethers.provider.getBlock(receipt.blockNumber);
+console.log("Receipt:", receipt);
+console.log("Transaction:", tx);
+const receipt = await ethers.provider.getTransactionReceipt("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+const tx = await ethers.provider.getTransaction("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+console.log("Receipt:", receipt);
+console.log("Transaction:", tx);
+const receipt = await ethers.provider.getTransactionReceipt("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+const tx = await ethers.provider.getTransaction("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+console.log("Receipt:", receipt);
+console.log("Transaction:", tx);
+const receipt = await ethers.provider.getTransactionReceipt("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+const tx = await ethers.provider.getTransaction("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+console.log("Receipt:", receipt);
+console.log("Transaction:", tx);
+const receipt = await ethers.provider.getTransactionReceipt("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+const tx = await ethers.provider.getTransaction("0xc257135c7d03d1da10079793d18ffb4881ae8d17b734060430c895ee812c0510");
+npx hardhat node
+console.log("Receipt:", receipt);
+console.log("Transaction:", tx);
+const receipt = await ethers.provider.getTransactionReceipt("0xYOUR_TX_HASH_HERE");
+const tx = await ethers.provider.getTransaction("0xYOUR_TX_HASH_HERE");getTransaction("0xYOUR_TX_HASH_HERE");0xYOUR_TX_HASH_HERE");tTransaction("0xYOUR_TX_HASH_HERE");
